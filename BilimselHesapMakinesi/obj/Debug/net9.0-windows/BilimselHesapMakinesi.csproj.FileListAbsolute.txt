@@ -1,0 +1,16 @@
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\bin\Debug\net9.0-windows\BilimselHesapMakinesi.exe
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\bin\Debug\net9.0-windows\BilimselHesapMakinesi.deps.json
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\bin\Debug\net9.0-windows\BilimselHesapMakinesi.runtimeconfig.json
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\bin\Debug\net9.0-windows\BilimselHesapMakinesi.dll
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\bin\Debug\net9.0-windows\BilimselHesapMakinesi.pdb
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.Form1.resources
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.csproj.GenerateResource.cache
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.AssemblyInfoInputs.cache
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.AssemblyInfo.cs
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.csproj.CoreCompileInputs.cache
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.dll
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\refint\BilimselHesapMakinesi.dll
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.pdb
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\BilimselHesapMakinesi.genruntimeconfig.cache
+C:\Users\iremm\source\repos\BilimselHesapMakinesi\BilimselHesapMakinesi\obj\Debug\net9.0-windows\ref\BilimselHesapMakinesi.dll
